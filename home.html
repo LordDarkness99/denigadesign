@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENIGA Design | Creative Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* Variabel Warna */
+        :root {
+            --primary-green: #1A3C34; /* Hijau Tua Elegan */
+            --accent-green: #2D5A4E;
+            --text-light: #F4F4F4;
+            --gold-accent: #C5A059;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--white);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(26, 60, 52, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-accent);
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(26, 60, 52, 0.8), rgba(26, 60, 52, 0.8)), 
+                        url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            background: var(--gold-accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.4s;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .btn:hover {
+            background: #b38f4d;
+            transform: translateY(-5px);
+        }
+
+        /* Philosophy Section (DENIGA) */
+        .philosophy {
+            padding: 100px 8%;
+            background: #f9f9f9;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 50px;
+        }
+
+        .deniga-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border-bottom: 4px solid var(--primary-green);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: var(--primary-green);
+            color: var(--white);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--gold-accent);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-green);
+            color: var(--text-light);
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .copy {
+            font-size: 12px;
+            opacity: 0.6;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">DENIGA.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1>DENIGA DESIGN</h1>
+        <p>Elegansi dalam desain, ketajaman dalam solusi. Kami mewujudkan ide menjadi karya seni digital yang istimewa.</p>
+        <a href="#about" class="btn">Pelajari Selengkapnya</a>
+    </header>
+
+    <section class="philosophy" id="about">
+        <h2 class="section-title">Our Philosophy</h2>
+        <div class="deniga-grid">
+            <div class="card">
+                <h3>D - Determination</h3>
+                <p>Semangat dan tekad tinggi untuk mencapai tujuan klien kami.</p>
+            </div>
+            <div class="card">
+                <h3>E - Energy</h3>
+                <p>Inovasi tanpa henti dan antusiasme dalam setiap karya yang diciptakan.</p>
+            </div>
+            <div class="card">
+                <h3>N - Navigate</h3>
+                <p>Kemampuan mengarahkan ide menuju solusi digital yang tepat sasaran.</p>
+            </div>
+            <div class="card">
+                <h3>I - Integrity</h3>
+                <p>Menjunjung kejujuran dan profesionalisme dalam setiap langkah kerjasama.</p>
+            </div>
+            <div class="card">
+                <h3>G - Grace</h3>
+                <p>Elegan dalam desain, halus dan berkelas dalam penyampaian pesan.</p>
+            </div>
+            <div class="card">
+                <h3>A - Artistry</h3>
+                <p>Sentuhan seni yang membedakan setiap karya menjadi istimewa.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-logo">DENIGA Design</div>
+        <p>Jl. Ketintang No. 156, Surabaya | (031) 555-0199</p>
+        <p>Email: hello@denigadesign.com</p>
+        <div class="copy">
+            &copy; 2026 DENIGA Design. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
